@@ -1,2 +1,1 @@
-* Code Documentation
-* Game Wiki
+Nothing here yet
