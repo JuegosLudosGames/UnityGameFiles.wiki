@@ -1,8 +1,8 @@
-# To Add Spell Data
+### To Add Spell Data
 * Find folder to store (Assets > Ressources > CustomData > SpellData) and highlight
 * On the top corner, go to Assets > Create > SpellData
 
-# Configurable Settings
+### Configurable Settings
 * SpellName: The name of the spell (Different from the asset name)
 * Range: Radius of Spell's hitbox
 * LifeTime: How long in seconds the Spell will stay until destroyed
