@@ -1,4 +1,4 @@
-### To Add Spell Data
+### Workflows (To Add Spell Data)
 * Find folder to store (Assets > Ressources > CustomData > SpellData) and highlight
 * On the top corner, go to Assets > Create > SpellData
 
