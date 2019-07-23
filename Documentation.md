@@ -1,2 +1,2 @@
 * Code Documentation
-* Editor Manual
+* [Editor Manual](https://github.com/Someoneawesome78/UnityGameFiles/wiki/Manual-Documentation)
