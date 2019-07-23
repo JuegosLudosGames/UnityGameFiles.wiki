@@ -1,1 +1,1 @@
-* SpellData
+* [SpellData](https://github.com/Someoneawesome78/UnityGameFiles/wiki/SpellData)
